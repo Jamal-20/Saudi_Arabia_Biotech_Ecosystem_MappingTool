@@ -1,0 +1,1555 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7c52da9074c67f2ef98d712672199ccb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+             <h3 align="center" style="font-size:20px; background-color: white; padding: 10px; border-radius: 5px; border: 1px solid grey;">
+             <b>🇸🇦 Saudi Biotech Ecosystem</b><br>
+             <span style="font-size:14px;">30 Companies Driving National Vision 2030</span>
+             </h3>
+             
+    
+<div style="position: fixed; 
+            top: 80px; left: 10px; width: 180px; height: auto; 
+            background-color: white; border: 2px solid grey; z-index: 9999; 
+            font-size: 12px; padding: 8px; border-radius: 5px;">
+<p style="margin: 0 0 8px; font-weight: bold; border-bottom: 1px solid #ccc; padding-bottom: 5px;">Company Types:</p>
+<p style="margin: 3px 0;"><i class="fa fa-square" style="color:blue; margin-right: 5px;"></i> Genomics</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:lightblue; margin-right: 5px;"></i> Diagnostics</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:darkblue; margin-right: 5px;"></i> Clinical</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:green; margin-right: 5px;"></i> Bioinformatics</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:red; margin-right: 5px;"></i> Biomanufacturing</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:orange; margin-right: 5px;"></i> Research</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:darkred; margin-right: 5px;"></i> Vaccine</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:black; margin-right: 5px;"></i> Government</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:pink; margin-right: 5px;"></i> Life-science</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:gray; margin-right: 5px;"></i> Medical devices</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:darkgreen; margin-right: 5px;"></i> AI health</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:purple; margin-right: 5px;"></i> Biotech</p><p style="margin: 3px 0;"><i class="fa fa-square" style="color:beige; margin-right: 5px;"></i> Pharma</p>
+</div>
+    
+            <div class="folium-map" id="map_7c52da9074c67f2ef98d712672199ccb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7c52da9074c67f2ef98d712672199ccb = L.map(
+                "map_7c52da9074c67f2ef98d712672199ccb",
+                {
+                    center: [23.8859, 45.0792],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_72ec84adb02721053e2d46c69ac2ba82 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_72ec84adb02721053e2d46c69ac2ba82.addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var marker_d98bdf7e3b875b2684da4d0d51b94c84 = L.marker(
+                [24.63983825848431, 47.15960183483129],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_b3f532394e31715d2879ae7da48cd742 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3934c61b5e3002905e97f4a82fb93933 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_392d0056c47b983ded3862426cb5164f = $(`<div id="html_392d0056c47b983ded3862426cb5164f" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: beige;'>ABBVIE Saudi</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Multinational subsidiary (pharma)</p>         <p style='margin: 2px 0;'><b>Category:</b> Pharma</p>     </div>     </div>`)[0];
+                popup_3934c61b5e3002905e97f4a82fb93933.setContent(html_392d0056c47b983ded3862426cb5164f);
+            
+        
+
+        marker_d98bdf7e3b875b2684da4d0d51b94c84.bindPopup(popup_3934c61b5e3002905e97f4a82fb93933)
+        ;
+
+        
+    
+    
+            marker_d98bdf7e3b875b2684da4d0d51b94c84.bindTooltip(
+                `<div>
+                     ABBVIE Saudi - Pharma
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d98bdf7e3b875b2684da4d0d51b94c84.setIcon(icon_b3f532394e31715d2879ae7da48cd742);
+            
+    
+            var marker_fc85ed06f635afcf9d4a7faeff288e6d = L.marker(
+                [25.229534981069794, 46.103959664353475],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_8aea664b688aa30a99b9f6d09e3b8a4a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc444007dec5d60f6726d93c3affcc87 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fc395fd73c0eb875a6a60386d959fc93 = $(`<div id="html_fc395fd73c0eb875a6a60386d959fc93" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: purple;'>Amgen Saudi</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Multinational subsidiary (biotech)</p>         <p style='margin: 2px 0;'><b>Category:</b> Biotech</p>     </div>     </div>`)[0];
+                popup_cc444007dec5d60f6726d93c3affcc87.setContent(html_fc395fd73c0eb875a6a60386d959fc93);
+            
+        
+
+        marker_fc85ed06f635afcf9d4a7faeff288e6d.bindPopup(popup_cc444007dec5d60f6726d93c3affcc87)
+        ;
+
+        
+    
+    
+            marker_fc85ed06f635afcf9d4a7faeff288e6d.bindTooltip(
+                `<div>
+                     Amgen Saudi - Biotech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fc85ed06f635afcf9d4a7faeff288e6d.setIcon(icon_8aea664b688aa30a99b9f6d09e3b8a4a);
+            
+    
+            var marker_dfd032d76d075ea1cf4902e820c13275 = L.marker(
+                [25.031982798494848, 46.19377970551219],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_9664d059e7abb20294d82f8d628cddcc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0da975990e8aaee03f726baca7c9f025 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d96b8b1ed8eb4a160e1dfd2512ce06bc = $(`<div id="html_d96b8b1ed8eb4a160e1dfd2512ce06bc" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>Anwa BioSciences (Anwa Medical Labs)</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Clinical Genomics / Diagnostics</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_0da975990e8aaee03f726baca7c9f025.setContent(html_d96b8b1ed8eb4a160e1dfd2512ce06bc);
+            
+        
+
+        marker_dfd032d76d075ea1cf4902e820c13275.bindPopup(popup_0da975990e8aaee03f726baca7c9f025)
+        ;
+
+        
+    
+    
+            marker_dfd032d76d075ea1cf4902e820c13275.bindTooltip(
+                `<div>
+                     Anwa BioSciences (Anwa Medical Labs) - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_dfd032d76d075ea1cf4902e820c13275.setIcon(icon_9664d059e7abb20294d82f8d628cddcc);
+            
+    
+            var marker_e440f875467f41cdd3e3f15bbfbd3590 = L.marker(
+                [24.568771234378076, 47.62741762786106],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_0ec18d4ead042824ccbc33e552db474a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "beige",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f8873e164bb3917a6831b0a7fcfda635 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0a76737802c0e867ec4626e57b1711ca = $(`<div id="html_0a76737802c0e867ec4626e57b1711ca" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: beige;'>Arabio</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Pharma / Biotech distributor</p>         <p style='margin: 2px 0;'><b>Category:</b> Pharma</p>     </div>     </div>`)[0];
+                popup_f8873e164bb3917a6831b0a7fcfda635.setContent(html_0a76737802c0e867ec4626e57b1711ca);
+            
+        
+
+        marker_e440f875467f41cdd3e3f15bbfbd3590.bindPopup(popup_f8873e164bb3917a6831b0a7fcfda635)
+        ;
+
+        
+    
+    
+            marker_e440f875467f41cdd3e3f15bbfbd3590.bindTooltip(
+                `<div>
+                     Arabio - Pharma
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e440f875467f41cdd3e3f15bbfbd3590.setIcon(icon_0ec18d4ead042824ccbc33e552db474a);
+            
+    
+            var marker_67b3d4917283d875cb7a27136bc9748c = L.marker(
+                [23.98185531966294, 46.63500976637514],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_9c66ca2640b7a3299cd1f804dfab944f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6f23ab8d6cc6813b5b259b1ea322be82 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7eaaeac5ead232f50c7602feca94bc91 = $(`<div id="html_7eaaeac5ead232f50c7602feca94bc91" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: orange;'>Biotech Innovations Company (BIC)</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Biologics / R&D</p>         <p style='margin: 2px 0;'><b>Category:</b> Research</p>     </div>     </div>`)[0];
+                popup_6f23ab8d6cc6813b5b259b1ea322be82.setContent(html_7eaaeac5ead232f50c7602feca94bc91);
+            
+        
+
+        marker_67b3d4917283d875cb7a27136bc9748c.bindPopup(popup_6f23ab8d6cc6813b5b259b1ea322be82)
+        ;
+
+        
+    
+    
+            marker_67b3d4917283d875cb7a27136bc9748c.bindTooltip(
+                `<div>
+                     Biotech Innovations Company (BIC) - Research
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_67b3d4917283d875cb7a27136bc9748c.setIcon(icon_9c66ca2640b7a3299cd1f804dfab944f);
+            
+    
+            var marker_e60c425265652b7c107d7b55c7c9c609 = L.marker(
+                [22.13563769760078, 38.83061868122371],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_bec7e9ea6cf3b017805d9c311ba53bd2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_97b049ec1757e044727fece65154d49b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c6bbc53e7b122cfa083c3e24327a2610 = $(`<div id="html_c6bbc53e7b122cfa083c3e24327a2610" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: green;'>Computational Bioscience Research Center (CBRC - KAUST)</h4>         <p style='margin: 2px 0;'><b>City:</b> Thuwal / KAUST</p>         <p style='margin: 2px 0;'><b>Type:</b> Research center / Bioinformatics</p>         <p style='margin: 2px 0;'><b>Category:</b> Bioinformatics</p>     </div>     </div>`)[0];
+                popup_97b049ec1757e044727fece65154d49b.setContent(html_c6bbc53e7b122cfa083c3e24327a2610);
+            
+        
+
+        marker_e60c425265652b7c107d7b55c7c9c609.bindPopup(popup_97b049ec1757e044727fece65154d49b)
+        ;
+
+        
+    
+    
+            marker_e60c425265652b7c107d7b55c7c9c609.bindTooltip(
+                `<div>
+                     Computational Bioscience Research Center (CBRC - KAUST) - Bioinformatics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_e60c425265652b7c107d7b55c7c9c609.setIcon(icon_bec7e9ea6cf3b017805d9c311ba53bd2);
+            
+    
+            var marker_9f02da85be9eb626757804e11df3657a = L.marker(
+                [23.76569371805412, 46.38372181891358],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_80ec37e9a3a8f2241139e3f7cdbf6070 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkgreen",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_596334c671613870b1268672b44a9405 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_cef86f8cebc8c6e785d02505a5bb7088 = $(`<div id="html_cef86f8cebc8c6e785d02505a5bb7088" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: darkgreen;'>DeepCARES</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Bio + AI health startup</p>         <p style='margin: 2px 0;'><b>Category:</b> AI health</p>     </div>     </div>`)[0];
+                popup_596334c671613870b1268672b44a9405.setContent(html_cef86f8cebc8c6e785d02505a5bb7088);
+            
+        
+
+        marker_9f02da85be9eb626757804e11df3657a.bindPopup(popup_596334c671613870b1268672b44a9405)
+        ;
+
+        
+    
+    
+            marker_9f02da85be9eb626757804e11df3657a.bindTooltip(
+                `<div>
+                     DeepCARES - AI health
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9f02da85be9eb626757804e11df3657a.setIcon(icon_80ec37e9a3a8f2241139e3f7cdbf6070);
+            
+    
+            var marker_06acf84eb733997d2bb56f4b54002256 = L.marker(
+                [24.805460721357807, 45.78096391921106],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_a0bc404d693855a0708c9bb7d9911b2e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1dff90ae492e7d4a15c2857bcd95ee38 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b7120f38c9d1670f4caf7b28c6ba7b6d = $(`<div id="html_b7120f38c9d1670f4caf7b28c6ba7b6d" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>Embryo</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Reproductive Genetics / Genomics Lab</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_1dff90ae492e7d4a15c2857bcd95ee38.setContent(html_b7120f38c9d1670f4caf7b28c6ba7b6d);
+            
+        
+
+        marker_06acf84eb733997d2bb56f4b54002256.bindPopup(popup_1dff90ae492e7d4a15c2857bcd95ee38)
+        ;
+
+        
+    
+    
+            marker_06acf84eb733997d2bb56f4b54002256.bindTooltip(
+                `<div>
+                     Embryo - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_06acf84eb733997d2bb56f4b54002256.setIcon(icon_a0bc404d693855a0708c9bb7d9911b2e);
+            
+    
+            var marker_7b25929a52f92633c3bac677d5419903 = L.marker(
+                [26.09743035558585, 50.1570864809929],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_df621f8bfbb2471f8e9da232685b28cc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cc3cee11a30783f71e71a1db4928dc8d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e7ab55958a03736ad1496bb71339473a = $(`<div id="html_e7ab55958a03736ad1496bb71339473a" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>Enigma Genomics</h4>         <p style='margin: 2px 0;'><b>City:</b> Dammam</p>         <p style='margin: 2px 0;'><b>Type:</b> Genomics lab / NGS services</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_cc3cee11a30783f71e71a1db4928dc8d.setContent(html_e7ab55958a03736ad1496bb71339473a);
+            
+        
+
+        marker_7b25929a52f92633c3bac677d5419903.bindPopup(popup_cc3cee11a30783f71e71a1db4928dc8d)
+        ;
+
+        
+    
+    
+            marker_7b25929a52f92633c3bac677d5419903.bindTooltip(
+                `<div>
+                     Enigma Genomics - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7b25929a52f92633c3bac677d5419903.setIcon(icon_df621f8bfbb2471f8e9da232685b28cc);
+            
+    
+            var marker_ad71cfb45e9ea2d1457a8bc0279f3010 = L.marker(
+                [24.636287122014988, 46.53992914989896],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_d0501ddbc13ffbd747d9f3a36ad211e9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ed552643fb504e3e6cdf14e6665b88e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e30454d2342781e21e2b90d0bd21f891 = $(`<div id="html_e30454d2342781e21e2b90d0bd21f891" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>FAIZGEN Bioinformatics Solutions</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Bioinformatics / Genomics services</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_5ed552643fb504e3e6cdf14e6665b88e.setContent(html_e30454d2342781e21e2b90d0bd21f891);
+            
+        
+
+        marker_ad71cfb45e9ea2d1457a8bc0279f3010.bindPopup(popup_5ed552643fb504e3e6cdf14e6665b88e)
+        ;
+
+        
+    
+    
+            marker_ad71cfb45e9ea2d1457a8bc0279f3010.bindTooltip(
+                `<div>
+                     FAIZGEN Bioinformatics Solutions - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ad71cfb45e9ea2d1457a8bc0279f3010.setIcon(icon_d0501ddbc13ffbd747d9f3a36ad211e9);
+            
+    
+            var marker_461421f652c442605a1244284a14b715 = L.marker(
+                [24.7900219058276, 46.238318360410155],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_9638d31b5a3f6ec982f0b10e79ef30d7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_13086cca108e6404a89348d946417990 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_90fa5bf90b651efc379b64465b7b06e6 = $(`<div id="html_90fa5bf90b651efc379b64465b7b06e6" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>Genalive Laboratory</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Clinical Genomics / Lab</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_13086cca108e6404a89348d946417990.setContent(html_90fa5bf90b651efc379b64465b7b06e6);
+            
+        
+
+        marker_461421f652c442605a1244284a14b715.bindPopup(popup_13086cca108e6404a89348d946417990)
+        ;
+
+        
+    
+    
+            marker_461421f652c442605a1244284a14b715.bindTooltip(
+                `<div>
+                     Genalive Laboratory - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_461421f652c442605a1244284a14b715.setIcon(icon_9638d31b5a3f6ec982f0b10e79ef30d7);
+            
+    
+            var marker_827a489b8502ed1bd30787a25585737a = L.marker(
+                [21.132849325679803, 38.797692864910736],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_ecf39ee1e0d701d4a7b6bfb72af75a3b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "gray",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b820d4ff1447fb11f83c578c3f45aa0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8baa17b9331baa918f903412a99e526e = $(`<div id="html_8baa17b9331baa918f903412a99e526e" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: gray;'>HealTec</h4>         <p style='margin: 2px 0;'><b>City:</b> Jeddah</p>         <p style='margin: 2px 0;'><b>Type:</b> Medical devices / biotech adjacent</p>         <p style='margin: 2px 0;'><b>Category:</b> Medical devices</p>     </div>     </div>`)[0];
+                popup_2b820d4ff1447fb11f83c578c3f45aa0.setContent(html_8baa17b9331baa918f903412a99e526e);
+            
+        
+
+        marker_827a489b8502ed1bd30787a25585737a.bindPopup(popup_2b820d4ff1447fb11f83c578c3f45aa0)
+        ;
+
+        
+    
+    
+            marker_827a489b8502ed1bd30787a25585737a.bindTooltip(
+                `<div>
+                     HealTec - Medical devices
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_827a489b8502ed1bd30787a25585737a.setIcon(icon_ecf39ee1e0d701d4a7b6bfb72af75a3b);
+            
+    
+            var marker_33ae24c4e2a2ef02996f3a5c2871c7a8 = L.marker(
+                [24.62256814804962, 46.60570552509792],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_c995527108856d458628441439a80862 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0524f7bdbeb189ab8c9a102d951b2c25 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_8efdb58dbe2e9d7bc17b914a252e3ed3 = $(`<div id="html_8efdb58dbe2e9d7bc17b914a252e3ed3" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: orange;'>Haven Scientific</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Biotech / research services</p>         <p style='margin: 2px 0;'><b>Category:</b> Research</p>     </div>     </div>`)[0];
+                popup_0524f7bdbeb189ab8c9a102d951b2c25.setContent(html_8efdb58dbe2e9d7bc17b914a252e3ed3);
+            
+        
+
+        marker_33ae24c4e2a2ef02996f3a5c2871c7a8.bindPopup(popup_0524f7bdbeb189ab8c9a102d951b2c25)
+        ;
+
+        
+    
+    
+            marker_33ae24c4e2a2ef02996f3a5c2871c7a8.bindTooltip(
+                `<div>
+                     Haven Scientific - Research
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_33ae24c4e2a2ef02996f3a5c2871c7a8.setIcon(icon_c995527108856d458628441439a80862);
+            
+    
+            var marker_3b4b3ee03b9dc05f8b72f4da79093f90 = L.marker(
+                [24.741995031491687, 46.89706654470112],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_da24aa55981806e5cf7941de7e9c540c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dcb1043e8208df411e2ae46db4bdbd50 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1ac023f9f05fa2eb30930449587aedbd = $(`<div id="html_1ac023f9f05fa2eb30930449587aedbd" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: purple;'>HUMAIN</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Biotech / Cell Culture & Media</p>         <p style='margin: 2px 0;'><b>Category:</b> Biotech</p>     </div>     </div>`)[0];
+                popup_dcb1043e8208df411e2ae46db4bdbd50.setContent(html_1ac023f9f05fa2eb30930449587aedbd);
+            
+        
+
+        marker_3b4b3ee03b9dc05f8b72f4da79093f90.bindPopup(popup_dcb1043e8208df411e2ae46db4bdbd50)
+        ;
+
+        
+    
+    
+            marker_3b4b3ee03b9dc05f8b72f4da79093f90.bindTooltip(
+                `<div>
+                     HUMAIN - Biotech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3b4b3ee03b9dc05f8b72f4da79093f90.setIcon(icon_da24aa55981806e5cf7941de7e9c540c);
+            
+    
+            var marker_1947fc0b0e334055faccdf8f817e37b7 = L.marker(
+                [25.46391610570184, 46.79481883317017],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_c3f3e94745f3d5d449fde76965a5efd1 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a65ed4d53c2c727dce0ca0e82b48e843 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_c59b82ce2e0952f07aab4cce2e5c7aa7 = $(`<div id="html_c59b82ce2e0952f07aab4cce2e5c7aa7" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: purple;'>Lifera</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Life Sciences Holding (PIF)</p>         <p style='margin: 2px 0;'><b>Category:</b> Biotech</p>     </div>     </div>`)[0];
+                popup_a65ed4d53c2c727dce0ca0e82b48e843.setContent(html_c59b82ce2e0952f07aab4cce2e5c7aa7);
+            
+        
+
+        marker_1947fc0b0e334055faccdf8f817e37b7.bindPopup(popup_a65ed4d53c2c727dce0ca0e82b48e843)
+        ;
+
+        
+    
+    
+            marker_1947fc0b0e334055faccdf8f817e37b7.bindTooltip(
+                `<div>
+                     Lifera - Biotech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1947fc0b0e334055faccdf8f817e37b7.setIcon(icon_c3f3e94745f3d5d449fde76965a5efd1);
+            
+    
+            var marker_493e09020e3af93d336fd2f1fd5a1ded = L.marker(
+                [23.944351046633038, 47.23397135526507],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_e6eff38c1365f5aed70ad65b56d82b58 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03d04e0bbef333948ed75720cda56773 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0131f7acfbeffbd0dc199e6eb4a358fc = $(`<div id="html_0131f7acfbeffbd0dc199e6eb4a358fc" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: pink;'>Med BioSystems Co.</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Life-science products & services</p>         <p style='margin: 2px 0;'><b>Category:</b> Life-science</p>     </div>     </div>`)[0];
+                popup_03d04e0bbef333948ed75720cda56773.setContent(html_0131f7acfbeffbd0dc199e6eb4a358fc);
+            
+        
+
+        marker_493e09020e3af93d336fd2f1fd5a1ded.bindPopup(popup_03d04e0bbef333948ed75720cda56773)
+        ;
+
+        
+    
+    
+            marker_493e09020e3af93d336fd2f1fd5a1ded.bindTooltip(
+                `<div>
+                     Med BioSystems Co. - Life-science
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_493e09020e3af93d336fd2f1fd5a1ded.setIcon(icon_e6eff38c1365f5aed70ad65b56d82b58);
+            
+    
+            var marker_29dd931cb935f4fd84869afe6023af06 = L.marker(
+                [24.847217945556732, 47.25974882239818],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_c307b6b6ff9c91bd5e2581ea6c19a6d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1cc517daf1df982206515b303c2c225b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_441f6560ace993a7cb21bbcdd70676c8 = $(`<div id="html_441f6560ace993a7cb21bbcdd70676c8" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: purple;'>NanoPalm</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Nanobiotechnology / Drug Delivery</p>         <p style='margin: 2px 0;'><b>Category:</b> Biotech</p>     </div>     </div>`)[0];
+                popup_1cc517daf1df982206515b303c2c225b.setContent(html_441f6560ace993a7cb21bbcdd70676c8);
+            
+        
+
+        marker_29dd931cb935f4fd84869afe6023af06.bindPopup(popup_1cc517daf1df982206515b303c2c225b)
+        ;
+
+        
+    
+    
+            marker_29dd931cb935f4fd84869afe6023af06.bindTooltip(
+                `<div>
+                     NanoPalm - Biotech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_29dd931cb935f4fd84869afe6023af06.setIcon(icon_c307b6b6ff9c91bd5e2581ea6c19a6d8);
+            
+    
+            var marker_164e297d58ab31ade359ac8dca5395a8 = L.marker(
+                [22.233016546424036, 39.3103651925367],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_e211bedf08eff993e4b3b19edc614adf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0a2035a28ec94acfa60d8360ef9f4f14 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_116ba4663212818aaf3ae540fa9b963c = $(`<div id="html_116ba4663212818aaf3ae540fa9b963c" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>NoorDx (Noor Diagnostics & Discovery)</h4>         <p style='margin: 2px 0;'><b>City:</b> Thuwal / KAUST</p>         <p style='margin: 2px 0;'><b>Type:</b> Genomics Lab / Diagnostics</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_0a2035a28ec94acfa60d8360ef9f4f14.setContent(html_116ba4663212818aaf3ae540fa9b963c);
+            
+        
+
+        marker_164e297d58ab31ade359ac8dca5395a8.bindPopup(popup_0a2035a28ec94acfa60d8360ef9f4f14)
+        ;
+
+        
+    
+    
+            marker_164e297d58ab31ade359ac8dca5395a8.bindTooltip(
+                `<div>
+                     NoorDx (Noor Diagnostics & Discovery) - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_164e297d58ab31ade359ac8dca5395a8.setIcon(icon_e211bedf08eff993e4b3b19edc614adf);
+            
+    
+            var marker_bbba3da495f74130d3c203d19557c9af = L.marker(
+                [24.30831752829788, 46.300175456862334],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_dfda6d8fcbc887f73fe019eba84c64b5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f5c2c5f03f1ec612732cc75e76ba2ab0 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fcb27b00215af5b60bc6151dec5a4703 = $(`<div id="html_fcb27b00215af5b60bc6151dec5a4703" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>Novo Genomics</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Genomics Lab / Company</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_f5c2c5f03f1ec612732cc75e76ba2ab0.setContent(html_fcb27b00215af5b60bc6151dec5a4703);
+            
+        
+
+        marker_bbba3da495f74130d3c203d19557c9af.bindPopup(popup_f5c2c5f03f1ec612732cc75e76ba2ab0)
+        ;
+
+        
+    
+    
+            marker_bbba3da495f74130d3c203d19557c9af.bindTooltip(
+                `<div>
+                     Novo Genomics - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_bbba3da495f74130d3c203d19557c9af.setIcon(icon_dfda6d8fcbc887f73fe019eba84c64b5);
+            
+    
+            var marker_4346108e0d0d8e8b6d5e8d559a0fd71e = L.marker(
+                [21.30421518080653, 39.186160360194926],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_9bfb199858d23a2212bdc7378ca2271f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_92f326acab6a368c279b987d64eb5e9a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_67658fd182a2cb5e93fcacf84d711c0e = $(`<div id="html_67658fd182a2cb5e93fcacf84d711c0e" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>Peregrine Genomics (KAUST spinout)</h4>         <p style='margin: 2px 0;'><b>City:</b> Jeddah/KAUST</p>         <p style='margin: 2px 0;'><b>Type:</b> University spinout / Genomics R&D</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_92f326acab6a368c279b987d64eb5e9a.setContent(html_67658fd182a2cb5e93fcacf84d711c0e);
+            
+        
+
+        marker_4346108e0d0d8e8b6d5e8d559a0fd71e.bindPopup(popup_92f326acab6a368c279b987d64eb5e9a)
+        ;
+
+        
+    
+    
+            marker_4346108e0d0d8e8b6d5e8d559a0fd71e.bindTooltip(
+                `<div>
+                     Peregrine Genomics (KAUST spinout) - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_4346108e0d0d8e8b6d5e8d559a0fd71e.setIcon(icon_9bfb199858d23a2212bdc7378ca2271f);
+            
+    
+            var marker_34fabfbf9b23233a28c46dc791dd944a = L.marker(
+                [24.160762855829756, 46.43493908780352],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_1573125a3f765f26709cb011d0418f6b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e3162f1618ac296f5b631f97c0e51584 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_47d6504610e033f16bfc830d00bd0819 = $(`<div id="html_47d6504610e033f16bfc830d00bd0819" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: red;'>SAUDIBIO (Saudi Biotechnology Manufacturing Co.)</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh/Sudair</p>         <p style='margin: 2px 0;'><b>Type:</b> Biomanufacturing / Fill-finish</p>         <p style='margin: 2px 0;'><b>Category:</b> Biomanufacturing</p>     </div>     </div>`)[0];
+                popup_e3162f1618ac296f5b631f97c0e51584.setContent(html_47d6504610e033f16bfc830d00bd0819);
+            
+        
+
+        marker_34fabfbf9b23233a28c46dc791dd944a.bindPopup(popup_e3162f1618ac296f5b631f97c0e51584)
+        ;
+
+        
+    
+    
+            marker_34fabfbf9b23233a28c46dc791dd944a.bindTooltip(
+                `<div>
+                     SAUDIBIO (Saudi Biotechnology Manufacturing Co.) - Biomanufacturing
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_34fabfbf9b23233a28c46dc791dd944a.setIcon(icon_1573125a3f765f26709cb011d0418f6b);
+            
+    
+            var marker_8434fd9e041c1614d6efa53b62c18d57 = L.marker(
+                [24.257229894126354, 40.56888046581434],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_d9236849370edd9c1f0dd255fab6d69b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e69fc9b7f3b9ab06a49b5afe717bd202 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0e7fcbb40f6d93635f1865d754a8b1ff = $(`<div id="html_0e7fcbb40f6d93635f1865d754a8b1ff" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: black;'>Saudi Genome Program (national program)</h4>         <p style='margin: 2px 0;'><b>City:</b> Nationwide (Riyadh coord)</p>         <p style='margin: 2px 0;'><b>Type:</b> Government program</p>         <p style='margin: 2px 0;'><b>Category:</b> Government</p>     </div>     </div>`)[0];
+                popup_e69fc9b7f3b9ab06a49b5afe717bd202.setContent(html_0e7fcbb40f6d93635f1865d754a8b1ff);
+            
+        
+
+        marker_8434fd9e041c1614d6efa53b62c18d57.bindPopup(popup_e69fc9b7f3b9ab06a49b5afe717bd202)
+        ;
+
+        
+    
+    
+            marker_8434fd9e041c1614d6efa53b62c18d57.bindTooltip(
+                `<div>
+                     Saudi Genome Program (national program) - Government
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8434fd9e041c1614d6efa53b62c18d57.setIcon(icon_d9236849370edd9c1f0dd255fab6d69b);
+            
+    
+            var marker_563a8fe4a9dda6973484257c32478f08 = L.marker(
+                [24.631476272062567, 47.43815011315436],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_662898c4b0ac3b11dc2166b5a2f8c87b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "darkred",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_99e4a5727e5ca1712d043eab7fbf7bc9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9371c55569ee6220c35bafcc041c792d = $(`<div id="html_9371c55569ee6220c35bafcc041c792d" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: darkred;'>SaudiVax</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Vaccine development / Biotech</p>         <p style='margin: 2px 0;'><b>Category:</b> Vaccine</p>     </div>     </div>`)[0];
+                popup_99e4a5727e5ca1712d043eab7fbf7bc9.setContent(html_9371c55569ee6220c35bafcc041c792d);
+            
+        
+
+        marker_563a8fe4a9dda6973484257c32478f08.bindPopup(popup_99e4a5727e5ca1712d043eab7fbf7bc9)
+        ;
+
+        
+    
+    
+            marker_563a8fe4a9dda6973484257c32478f08.bindTooltip(
+                `<div>
+                     SaudiVax - Vaccine
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_563a8fe4a9dda6973484257c32478f08.setIcon(icon_662898c4b0ac3b11dc2166b5a2f8c87b);
+            
+    
+            var marker_21fbc6a54afc506d0a1b64e1868e19aa = L.marker(
+                [24.510074622026913, 47.14596912906409],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_241859d8bf2a9a94d02bea289cafcfac = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_55a059d10d1de0be6ae7e809d40b88d4 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e3740a7fbfe5a6fa05faf51406faa4fc = $(`<div id="html_e3740a7fbfe5a6fa05faf51406faa4fc" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: purple;'>Tawasef Biotech</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Biotech company</p>         <p style='margin: 2px 0;'><b>Category:</b> Biotech</p>     </div>     </div>`)[0];
+                popup_55a059d10d1de0be6ae7e809d40b88d4.setContent(html_e3740a7fbfe5a6fa05faf51406faa4fc);
+            
+        
+
+        marker_21fbc6a54afc506d0a1b64e1868e19aa.bindPopup(popup_55a059d10d1de0be6ae7e809d40b88d4)
+        ;
+
+        
+    
+    
+            marker_21fbc6a54afc506d0a1b64e1868e19aa.bindTooltip(
+                `<div>
+                     Tawasef Biotech - Biotech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_21fbc6a54afc506d0a1b64e1868e19aa.setIcon(icon_241859d8bf2a9a94d02bea289cafcfac);
+            
+    
+            var marker_a75a100038a82f93b960f0d2df3376c6 = L.marker(
+                [25.25988050299681, 46.19876193275049],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_94a7ddb58c627adeaeaca87dc6b5c147 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_95c3d66d40b55eb65b57df3c11d99a1b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_07eb5755d1687dc847076d996b07bd76 = $(`<div id="html_07eb5755d1687dc847076d996b07bd76" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: pink;'>Wayakit</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Biotech / Life-science services</p>         <p style='margin: 2px 0;'><b>Category:</b> Life-science</p>     </div>     </div>`)[0];
+                popup_95c3d66d40b55eb65b57df3c11d99a1b.setContent(html_07eb5755d1687dc847076d996b07bd76);
+            
+        
+
+        marker_a75a100038a82f93b960f0d2df3376c6.bindPopup(popup_95c3d66d40b55eb65b57df3c11d99a1b)
+        ;
+
+        
+    
+    
+            marker_a75a100038a82f93b960f0d2df3376c6.bindTooltip(
+                `<div>
+                     Wayakit - Life-science
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a75a100038a82f93b960f0d2df3376c6.setIcon(icon_94a7ddb58c627adeaeaca87dc6b5c147);
+            
+    
+            var marker_aac3927334eece652fee849371202923 = L.marker(
+                [21.810859848971255, 38.80191687227452],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_7e8019527f72c891c44e5e7e111aa7f5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f9df6eee073a20fcb8efb7f0daeeb944 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_ed042849323874ed12ec148251f37a15 = $(`<div id="html_ed042849323874ed12ec148251f37a15" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>X-Genome (Xgenome)</h4>         <p style='margin: 2px 0;'><b>City:</b> Jeddah/Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Genomics / Diagnostics</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_f9df6eee073a20fcb8efb7f0daeeb944.setContent(html_ed042849323874ed12ec148251f37a15);
+            
+        
+
+        marker_aac3927334eece652fee849371202923.bindPopup(popup_f9df6eee073a20fcb8efb7f0daeeb944)
+        ;
+
+        
+    
+    
+            marker_aac3927334eece652fee849371202923.bindTooltip(
+                `<div>
+                     X-Genome (Xgenome) - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aac3927334eece652fee849371202923.setIcon(icon_7e8019527f72c891c44e5e7e111aa7f5);
+            
+    
+            var marker_16649f54d62af911e9a52f23bc4d05e3 = L.marker(
+                [25.088447659427086, 46.61215077472283],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_5c7b901b0db00acd951af152d0415dcc = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d8f6de248298cf001a7e92db55b8088c = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_7a8e60aab0bbea5edc535510dde7cae6 = $(`<div id="html_7a8e60aab0bbea5edc535510dde7cae6" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: purple;'>nan</h4>         <p style='margin: 2px 0;'><b>City:</b> nan</p>         <p style='margin: 2px 0;'><b>Type:</b> nan</p>         <p style='margin: 2px 0;'><b>Category:</b> Biotech</p>     </div>     </div>`)[0];
+                popup_d8f6de248298cf001a7e92db55b8088c.setContent(html_7a8e60aab0bbea5edc535510dde7cae6);
+            
+        
+
+        marker_16649f54d62af911e9a52f23bc4d05e3.bindPopup(popup_d8f6de248298cf001a7e92db55b8088c)
+        ;
+
+        
+    
+    
+            marker_16649f54d62af911e9a52f23bc4d05e3.bindTooltip(
+                `<div>
+                     nan - Biotech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_16649f54d62af911e9a52f23bc4d05e3.setIcon(icon_5c7b901b0db00acd951af152d0415dcc);
+            
+    
+            var marker_193310526a1d1543984563de2de17fa4 = L.marker(
+                [24.3419586448075, 46.57582176933384],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_f6179f6339ffba23aad900be7e08dd38 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4611dd1bf50536ac00848c6b8e36c929 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d471eba9258b7f3f493ce349945b6f61 = $(`<div id="html_d471eba9258b7f3f493ce349945b6f61" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: blue;'>Embryo Co</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Reproductive Genetics / Genomics Lab</p>         <p style='margin: 2px 0;'><b>Category:</b> Genomics</p>     </div>     </div>`)[0];
+                popup_4611dd1bf50536ac00848c6b8e36c929.setContent(html_d471eba9258b7f3f493ce349945b6f61);
+            
+        
+
+        marker_193310526a1d1543984563de2de17fa4.bindPopup(popup_4611dd1bf50536ac00848c6b8e36c929)
+        ;
+
+        
+    
+    
+            marker_193310526a1d1543984563de2de17fa4.bindTooltip(
+                `<div>
+                     Embryo Co - Genomics
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_193310526a1d1543984563de2de17fa4.setIcon(icon_f6179f6339ffba23aad900be7e08dd38);
+            
+    
+            var marker_fc9d27481a223d025fce076394aeeca8 = L.marker(
+                [23.921971605479484, 46.31067881361873],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_f9e5347de37a41914363fde5c5d0a288 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b0d923b8ff6049ca0103f096c3300d8b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b0a8d0663fda0f25361a12773780c3db = $(`<div id="html_b0a8d0663fda0f25361a12773780c3db" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: red;'>Misbar Biotech</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Manufacture of laboratory reagents, medical consumables, and blood tubes</p>         <p style='margin: 2px 0;'><b>Category:</b> Biomanufacturing</p>     </div>     </div>`)[0];
+                popup_b0d923b8ff6049ca0103f096c3300d8b.setContent(html_b0a8d0663fda0f25361a12773780c3db);
+            
+        
+
+        marker_fc9d27481a223d025fce076394aeeca8.bindPopup(popup_b0d923b8ff6049ca0103f096c3300d8b)
+        ;
+
+        
+    
+    
+            marker_fc9d27481a223d025fce076394aeeca8.bindTooltip(
+                `<div>
+                     Misbar Biotech - Biomanufacturing
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_fc9d27481a223d025fce076394aeeca8.setIcon(icon_f9e5347de37a41914363fde5c5d0a288);
+            
+    
+            var marker_10a7a2c0761b650d9d923addb53ed312 = L.marker(
+                [24.235523357466832, 47.191425811404144],
+                {
+}
+            ).addTo(map_7c52da9074c67f2ef98d712672199ccb);
+        
+    
+            var icon_c1dd3111de77f749cbc00aed5718a690 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "flask",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_eaf2d95315cf898c8f67b5b0b3076354 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0899c942bbb97b4dda75a921beb60b29 = $(`<div id="html_0899c942bbb97b4dda75a921beb60b29" style="width: 100.0%; height: 100.0%;">     <div style='min-width: 200px;'>         <h4 style='margin: 5px 0; color: purple;'>Second Advance Medical Company</h4>         <p style='margin: 2px 0;'><b>City:</b> Riyadh</p>         <p style='margin: 2px 0;'><b>Type:</b> Biotech / Cell Culture & Media</p>         <p style='margin: 2px 0;'><b>Category:</b> Biotech</p>     </div>     </div>`)[0];
+                popup_eaf2d95315cf898c8f67b5b0b3076354.setContent(html_0899c942bbb97b4dda75a921beb60b29);
+            
+        
+
+        marker_10a7a2c0761b650d9d923addb53ed312.bindPopup(popup_eaf2d95315cf898c8f67b5b0b3076354)
+        ;
+
+        
+    
+    
+            marker_10a7a2c0761b650d9d923addb53ed312.bindTooltip(
+                `<div>
+                     Second Advance Medical Company - Biotech
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_10a7a2c0761b650d9d923addb53ed312.setIcon(icon_c1dd3111de77f749cbc00aed5718a690);
+            
+</script>
+</html>
